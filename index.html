@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favour Otto-Uba | Portfolio</title>
+  <style>
+    /* ============ RESET & BASE ============ */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; }
+
+    /* ============ NAVBAR ============ */
+    header {
+      background: #0b132b;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+    }
+
+    /* ============ HERO SECTION ============ */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(to right, #0b132b, #1c2541);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+    }
+
+    .hero span {
+      color: #00b4d8;
+    }
+
+    .hero p {
+      margin: 15px 0;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-inline: auto;
+    }
+
+    .btn {
+      background: #00b4d8;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      display: inline-block;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0077b6;
+    }
+
+    /* ============ ABOUT ============ */
+    .about {
+      max-width: 1000px;
+      margin: auto;
+      padding: 80px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 250px;
+      border-radius: 50%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .about-text h2 {
+      color: #0b132b;
+      margin-bottom: 15px;
+    }
+
+    /* ============ PROJECTS ============ */
+    .projects {
+      background: #f1f1f1;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .projects h2 {
+      margin-bottom: 40px;
+      color: #0b132b;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .project-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* ============ CONTACT ============ */
+    .contact {
+      padding: 80px 20px;
+      max-width: 600px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: #0b132b;
+      margin-bottom: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #00b4d8;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0077b6;
+    }
+
+    /* ============ FOOTER ============ */
+    footer {
+      background: #0b132b;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .about {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <div class="logo">Favour Otto-Uba</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Hello, I'm <span>Favour Otto-Uba</span></h1>
+      <p>A passionate Software & Robotics Developer focused on building creative, efficient, and future-ready solutions.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <img src="https://via.placeholder.com/250" alt="Favour Otto-Uba" />
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I'm a dedicated developer with skills in software, design, and robotics. 
+        I combine creativity and technical knowledge to build user-friendly solutions.
+      </p>
+      <p>
+        Skilled in HTML, CSS, JavaScript, Python, and embedded systems.
+        I’m always learning and exploring new technologies.
+      </p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 1" />
+        <h3>Robotics Control System</h3>
+        <p>A Python-based robot control dashboard with live feedback.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 2" />
+        <h3>Portfolio Website</h3>
+        <p>Modern, responsive personal site built with HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 3" />
+        <h3>AI Chat App</h3>
+        <p>Lightweight chatbot using NLP and Python Flask backend.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="return sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Favour Otto-Uba. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // ===== JS INTERACTION =====
+    function sendMessage(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      alert("Thanks, " + name + "! Your message has been sent.");
+      e.target.reset();
+      return false;
+    }
+
+    console.log("Favour Otto-Uba Portfolio loaded successfully");
+  </script>
+</body>
+</html>
